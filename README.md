@@ -1,91 +1,146 @@
-# IDA KRISTINE
+<div align="center">
 
-### COMPUTER SCIENCE STUDENT · SOFTWARE DEVELOPMENT
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=180&section=header&text=IDA%20KRISTINE&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=COMPUTER%20SCIENCE%20%2F%20SOFTWARE%20DEVELOPMENT&descSize=13&descAlignY=70&descColor=58A6FF" width="100%"/>
 
-*Building, learning and solving problems through code.*
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Computer+Science+Student;Software+Development+Enthusiast;Learning.+Building.+Improving.)](https://git.io/typing-svg)
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=flat-square&logo=github&logoColor=58A6FF)](https://github.com/idakirstine)
+[![University](https://img.shields.io/badge/AAU-COMPUTER_SCIENCE-0D1117?style=flat-square&logoColor=58A6FF)](https://www.aau.dk/)
+![Location](https://img.shields.io/badge/DENMARK-0D1117?style=flat-square&logoColor=58A6FF)
+
+</div>
 
 ---
 
-## `01 / ABOUT ME`
+## `01` — PROFILE
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### Hello, I'm Ida.
 
 I'm a Computer Science student at **Aalborg University**, interested in software development, algorithms and data-driven problem solving.
 
-I enjoy understanding how things work, turning complex problems into structured solutions and continuously developing my technical skills.
+I enjoy breaking down complex problems, understanding the logic behind systems and turning ideas into working solutions.
 
-- 🎓 BSc Computer Science — Aalborg University
-- 💻 Currently working with C and software development
-- 🧠 Interested in algorithms, mathematics and data analysis
-- ⚡ Always learning something new
+- BSc Computer Science — AAU
+- Currently developing in C and C#
+- Interested in computational problem solving and AI
+- Exploring the connection between programming and data
 
----
+</td>
+<td width="35%" align="center" valign="middle">
 
-## `02 / GITHUB ANALYTICS`
+<img src="https://github-readme-stats.vercel.app/api?username=idakirstine&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true&rank_icon=percentile" width="100%" alt="GitHub statistics"/>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=idakirstine&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=idakirstine\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9\&icon_color=58A6FF\&include_all_commits=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=idakirstine&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=idakirstine\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9)" height="165" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=idakirstine&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF](https://streak-stats.demolab.com?user=idakirstine\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF)" width="70%" />
-\</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## `03 / TECH STACK`
+## `02` — DEVELOPER ANALYTICS
 
-**PROGRAMMING LANGUAGES**
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=idakirstine&layout=donut-vertical&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" height="210" alt="Most used languages"/>
 
-\
+<br/><br/>
 
+<img src="https://streak-stats.demolab.com?user=idakirstine&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="90%" alt="Contribution streak"/>
 
-**TOOLS & TECHNOLOGIES**
-
-
-
-\
-
+</div>
 
 ---
 
-## `04 / SELECTED PROJECTS`
+## `03` — TECHNOLOGY STACK
 
-### 01 — Epidemic Simulation Game
+<div align="center">
 
-**C · Agent-Based Modelling · SIR Model**
+### PROGRAMMING
 
-A game developed as part of a university project, designed to demonstrate how epidemics spread and how preventive measures such as handwashing and social distancing can affect transmission.
+<img src="https://skillicons.dev/icons?i=c,cs,dotnet,sql&theme=dark" alt="Programming languages and frameworks"/>
 
-[View repository →](https://github.com/idakirstine/Epidemi_game_p1)
+### DEVELOPMENT TOOLS
 
-### 02 — C Programming Exercises
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,clion&theme=dark" alt="Development tools"/>
 
-**C · Functions · Problem Solving**
-
-A collection of programming exercises focused on developing fundamental programming skills and working with functions.
-
-[View repository →](https://github.com/idakirstine/Opgave-funktioner)
-
-### 03 — Output & Functions
-
-**C · Programming Fundamentals**
-
-Programming exercises exploring output, functions and fundamental C concepts.
-
-[View repository →](https://github.com/idakirstine/Output_Funktioner_Opgaver)
+</div>
 
 ---
 
-## `05 / CURRENT FOCUS`
+## `04` — SELECTED PROJECTS
 
-- Strengthening my programming fundamentals in C.
-- Exploring algorithms and computational problem solving.
-- Developing structured software solutions.
-- Improving my understanding of data and software architecture.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / EPIDEMIC SIMULATION
+
+`C` `SIR MODEL` `AGENT-BASED MODEL`
+
+An interactive game exploring epidemic transmission and the effects of preventive interventions such as handwashing and social distancing.
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / GAUSS-JORDAN ELIMINATION
+
+`C#` `LINEAR ALGEBRA` `ALGORITHMS`
+
+A mathematical programming project implementing Gaussian elimination and partial pivoting to solve systems of linear equations.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![Explore repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/idakirstine?tab=repositories)
+
+</div>
 
 ---
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-58A6FF?style=flat-square](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-58A6FF?style=flat-square)" /> \</p>
+## `05` — CURRENT FOCUS
 
-\<p align="center">   \<i>Curiosity drives development. Consistency builds expertise.\</i> \</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**CURRENTLY DEVELOPING**
+
+- Programming fundamentals
+- Data structures and algorithms
+- Software design
+- Mathematical problem solving
+
+</td>
+<td width="50%" valign="top">
+
+**INTERESTED IN EXPLORING**
+
+- Data analysis
+- Software architecture
+- Computational modelling
+- More advanced programming
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=90&section=footer&text=ALWAYS%20BUILDING.&fontSize=20&fontColor=58A6FF&fontAlignY=55" width="100%"/>
+
+<sub>Designed with curiosity. Developed with consistency.</sub>
+
+</div>
+```
