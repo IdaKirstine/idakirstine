@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=180&section=header&text=IDA%20KRISTINE&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=COMPUTER%20SCIENCE%20%2F%20SOFTWARE%20DEVELOPMENT&descSize=13&descAlignY=70&descColor=58A6FF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=180&section=header&text=IDA%20KRISTINE&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=COMPUTER%20SCIENCE&descSize=13&descAlignY=70&descColor=58A6FF" width="100%"/>
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 ## 01 — ABOUT ME
 
-### Hello, I'm Ida.
+### Hello, I'm Ida Kirstine.
 
 I'm a Computer Science student at **Aalborg University**, interested in software development, algorithms and data-driven problem solving.
 
