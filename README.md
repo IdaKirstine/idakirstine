@@ -58,7 +58,8 @@ I also enjoy exploring AI, and learning how to use it efffectivly.
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=idakirstine&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
 
 </div>
-```
+
+
 
 ## `03` — TECHNOLOGY STACK
 
