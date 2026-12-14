@@ -49,15 +49,16 @@ I also enjoy exploring AI, and learning how to use it efffectivly.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=idakirstine&layout=donut-vertical&hide_border=true&bg_color=4D6EA8&title_color=58A6FF&text_color=C9D1D9&langs_count=6" height="210" alt="Most used languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=idakirstine&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=idakirstine&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=idakirstine&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="90%" alt="Contribution streak"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=idakirstine&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
 
 </div>
-
----
+```
 
 ## `03` — TECHNOLOGY STACK
 
