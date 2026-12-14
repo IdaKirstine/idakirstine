@@ -27,7 +27,7 @@
 I'm a Computer Science student at **Aalborg University**, interested in software development, algorithms and data-driven problem solving.
 
 I enjoy breaking down complex problems, understanding the logic behind systems and turning ideas into working solutions. 
-I also enjoy exploring AI, and learning how to use it efffectivly.
+I also enjoy exploring AI and learning how to use it effectively.
 
 - BSc Computer Science — AAU
 - Currently developing in C and C#
@@ -49,7 +49,7 @@ I also enjoy exploring AI, and learning how to use it efffectivly.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=idakirstine&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=idakirstine&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=idakirstine&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" />
 
