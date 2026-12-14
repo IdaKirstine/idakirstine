@@ -49,7 +49,10 @@ I also enjoy exploring AI and learning how to use it effectively.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=idakirstine&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
+<img 
+  src="https://github-readme-stats.vercel.app/api username=idakirstine&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF"
+  width="49%" 
+  alt="most used languages" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=idakirstine&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" />
 
