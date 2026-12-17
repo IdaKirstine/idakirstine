@@ -16,7 +16,7 @@
 
 ---
 
-## 01 — ABOUT ME
+## 01 ABOUT ME
 
 ### Hello, I'm Ida Kirstine.
 
@@ -31,7 +31,7 @@ I enjoy breaking down complex problems, understanding how systems work and turni
 
 ---
 
-## 02 — DEVELOPER ANALYTICS
+## 02 DEVELOPER ANALYTICS
 
 <div align="center">
 
@@ -41,7 +41,7 @@ I enjoy breaking down complex problems, understanding how systems work and turni
 
 ---
 
-## 03 — TECHNOLOGY STACK
+## 03 TECHNOLOGY STACK
 
 <div align="center">
 
@@ -57,7 +57,7 @@ I enjoy breaking down complex problems, understanding how systems work and turni
 
 ---
 
-## 04 — SELECTED PROJECTS
+## 04 SELECTED PROJECTS
 
 ### 01 / EPIDEMIC SIMULATION
 
@@ -79,7 +79,7 @@ A mathematical programming project implementing Gauss-Jordan elimination and par
 
 ---
 
-## 05 — CURRENT FOCUS
+## 05 CURRENT FOCUS
 
 | CURRENTLY DEVELOPING | INTERESTED IN EXPLORING |
 |---|---|
