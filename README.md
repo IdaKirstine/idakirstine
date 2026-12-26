@@ -6,7 +6,7 @@
 
 ## 🕹️ Player profile
 
-I'm a first-semester BSc Computer Science student at Aalborg University. **Skriv én sætning om, hvad du interesserer dig for.**
+I'm a Second-semester BSc Computer Science student at Aalborg University. I am interested in building larger coding projects, as well as experimenting with AI.
 
 ## 🏆 Projects
 
@@ -18,9 +18,9 @@ I'm a first-semester BSc Computer Science student at Aalborg University. **Skriv
 ## 🎒 Inventory
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,python,c" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,Visual_Studio_2022,CLion,python,C,C#" alt="tools" />
 </p>
 
 ## 📈 Current quest
 
-- **Skriv hvad du lærer lige nu**
+Currently, I am focusing on developing strong coding skills and learning how to actively use them in fun projects.
