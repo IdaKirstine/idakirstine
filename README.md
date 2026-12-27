@@ -9,9 +9,12 @@
 I'm a Second-semester BSc Computer Science student at Aalborg University. I am interested in building larger coding projects, as well as experimenting with AI.
 
 
-## Tools
+## Tools & languages
 
-<img src="https://skillicons.dev/icons?i=cs,clion,visualstudio,vscode,git,github" alt="C#, CLion, Visual Studio, Visual Studio Code, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=clion,visualstudio,vscode,git,github" alt="CLion, Visual Studio, Visual Studio Code, Git, GitHub" />
+ 
+<br>
+<img src="https://skillicons.dev/icons?i=cs,c,python" alt="C#, C, python" />
  
 <br>
  
