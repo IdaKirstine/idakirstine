@@ -11,7 +11,7 @@ I'm a Second-semester BSc Computer Science student at Aalborg University. I am i
 
 ## Tools
 
-<img src="https://skillicons.dev/icons?i=cs,clion,visualstudio,visualstudiocode,git,github" alt="C#, CLion, Visual Studio, Visual Studio Code, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=cs,clion,visualstudio,visualstudio_code,git,github" alt="C#, CLion, Visual Studio, Visual Studio Code, Git, GitHub" />
  
 <br>
  
